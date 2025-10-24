@@ -1,0 +1,221 @@
+.solid-principles {
+  animation: fadeIn 0.5s ease-in;
+}
+
+.solid-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.solid-header h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.solid-subtitle {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+.solid-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.solid-button {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-align: left;
+}
+
+.solid-button:hover {
+  border-color: var(--primary);
+  background-color: #fffaf0;
+  transform: translateX(8px);
+  box-shadow: 0 4px 12px rgba(241, 139, 21, 0.2);
+}
+
+.solid-button.active {
+  background: linear-gradient(135deg, rgba(241, 139, 21, 0.15), rgba(250, 204, 31, 0.15));
+  border-color: var(--primary);
+  transform: translateX(8px);
+  box-shadow: 0 4px 12px rgba(241, 139, 21, 0.25);
+}
+
+.solid-letter {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  box-shadow: 0 4px 8px var(--shadow);
+}
+
+.solid-button-text {
+  flex: 1;
+}
+
+.solid-button-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.solid-button-title {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.solid-content {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 2rem;
+  border: 2px solid var(--border);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.principle-header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.principle-badge {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px var(--shadow);
+}
+
+.principle-header h2 {
+  font-size: 2rem;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.principle-header h3 {
+  font-size: 1.2rem;
+  color: var(--primary);
+  margin: 0.25rem 0 0 0;
+  font-weight: 600;
+}
+
+.principle-description {
+  background-color: #fffaf0;
+  border-left: 4px solid var(--primary);
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  border: 2px solid rgba(241, 139, 21, 0.2);
+}
+
+.principle-description p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.principle-benefits {
+  margin-bottom: 2rem;
+}
+
+.principle-benefits h3 {
+  font-size: 1.2rem;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.principle-benefits ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 0.75rem;
+}
+
+.principle-benefits li {
+  padding: 0.75rem 1rem;
+  background-color: #fff5e6;
+  border-radius: 8px;
+  border-left: 3px solid var(--secondary);
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  transition: all 0.3s;
+}
+
+.principle-benefits li:hover {
+  background-color: #fffaf0;
+  border-color: var(--primary);
+  transform: translateX(4px);
+  box-shadow: 0 2px 8px var(--shadow);
+}
+
+@media (max-width: 768px) {
+  .solid-header h1 {
+    font-size: 2rem;
+  }
+
+  .solid-subtitle {
+    font-size: 1rem;
+  }
+
+  .solid-button {
+    padding: 1rem;
+  }
+
+  .solid-letter {
+    width: 40px;
+    height: 40px;
+    font-size: 1.25rem;
+  }
+
+  .principle-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .principle-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .solid-content {
+    padding: 1.5rem;
+  }
+
+  .principle-benefits ul {
+    grid-template-columns: 1fr;
+  }
+}
